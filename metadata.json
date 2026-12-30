@@ -1,0 +1,6 @@
+{
+  "name": "AVIJIT SURMANDIR - Premium Indian Classical Musical Instruments",
+  "description": "Exquisite traditional Indian classical musical instruments crafted by master artisans. Sitar, Tanpura, Sarod, and more.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
