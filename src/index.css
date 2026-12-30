@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@custom-variant dark (&:where(.dark, .dark *));
+
+@layer base {
+  body {
+    background-color: #FBF7EF;
+    color: #071B3B;
+    font-family: 'Hind Siliguri', 'Playfair Display', sans-serif;
+  }
+}
+
+.font-serif-luxury {
+  font-family: 'Playfair Display', serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel', serif;
+}
+
+.font-bengali {
+  font-family: 'Hind Siliguri', sans-serif;
+}
+
+.bg-gold-gradient {
+  background: linear-gradient(135deg, #DFBD6B 0%, #B08A3E 50%, #8E6B29 100%);
+}
+
+.text-gold-gradient {
+  background: linear-gradient(135deg, #F3E5AB 0%, #B08A3E 50%, #D4AF37 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.border-gold-subtle {
+  border-color: rgba(176, 138, 62, 0.35);
+}
+
+.shadow-luxury {
+  box-shadow: 0 20px 40px -15px rgba(7, 27, 59, 0.12);
+}
+
